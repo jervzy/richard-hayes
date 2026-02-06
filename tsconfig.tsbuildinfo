@@ -1,0 +1,1 @@
+{"root":["./app.tsx","./constants.tsx","./index.tsx","./types.ts","./vite.config.ts","./components/footer.tsx","./components/gallery.tsx","./components/hero.tsx","./components/logo.tsx","./components/navbar.tsx","./components/rhstandard.tsx","./components/services.tsx","./pages/home.tsx","./pages/quote.tsx","./services/geminiservice.ts"],"version":"5.8.3"}
